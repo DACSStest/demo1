@@ -103,3 +103,9 @@ plot(frag23_sub$S1,
 #install.packages("sjPlot")
 library(sjPlot)
 plot_models(model)
+
+# EXPORT ----
+
+saveRDS(fragility23,file = "fragility23.rds")
+
+rdsfile=readRDS("fragility23.rds")
