@@ -37,7 +37,7 @@ tail(fragility23,10)
 ## E2: Economic Inequality
 ## into object 'frag23_sub'
 
-grep(pattern = "Cou|S1|P1|E2|otal",
+grep(pattern = "Cou|S1|P1|E2|otal", #regular expression
      x = names(fragility23),
      fixed = F,value = T) # test
 
@@ -103,4 +103,3 @@ plot(frag23_sub$S1,
 #install.packages("sjPlot")
 library(sjPlot)
 plot_models(model)
-

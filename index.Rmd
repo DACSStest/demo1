@@ -1,0 +1,14 @@
+---
+title: An R Markdown document converted from "Demo1.ipynb"
+output: html_document
+---
+
+# **My first session**
+
+This is an R code
+
+```{r}
+x = 1 + 10
+x
+```
+
